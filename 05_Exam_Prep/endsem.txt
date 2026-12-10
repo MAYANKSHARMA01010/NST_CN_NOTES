@@ -1,0 +1,73 @@
+Computer Networks – End-Semester Examination Structure & Syllabus
+
+Course Codes: CSAI321 / CSA01C3203
+Course Name: Computer Networks
+Programme: B.Tech CS & AI and B.Tech CS & DS (Semester 5)
+Format: Pen-and-paper exam | Duration: 3 hours | Maximum Marks: 100
+Calculator Rule: Scientific calculators are PROHIBITED.
+
+====================================================================
+OFFICIAL EXAMINATION STRUCTURE (From Sample Practice Paper)
+====================================================================
+
+1. Section A: Multiple Choice — 30 Marks
+   - 15 questions × 2 marks each (attempt all)
+   - Write one option letter per question.
+
+2. Section B: Comprehension — 10 Marks
+   - Scenario-based passage with 5 fill-in-the-blank questions × 2 marks each (attempt all)
+
+3. Section C: Subjective — 60 Marks
+   - Attempt any 5 of 6 questions × 12 marks each
+   - Start each answer on a fresh page and answer its parts in order.
+   - Include a clear, labelled diagram for each answer, show intermediate working where applicable, and state any additional assumptions.
+
+====================================================================
+OFFICIAL SYLLABUS UNITS (CN — End-Semester Exam Syllabus, 25 Nov 2026)
+Covers all 24 lectures (Weeks 1–12)
+====================================================================
+
+Unit 1. How the Internet Works (Weeks 1–2)
+- Internet structure: network edge, access networks, network core
+- Packet switching vs. circuit switching; delay, loss, throughput
+- Protocol layers: OSI vs. TCP/IP, encapsulation
+- Network devices, topologies; AWS Regions, AZs, VPC
+
+Unit 2. Application Layer (Weeks 3–4)
+- HTTP/1.1, HTTP/2, HTTP/3; client-server vs. P2P; REST APIs
+- HTTPS and the TLS handshake; certificates, ACM
+- DNS and AWS Route 53
+- Web caching, CDNs (CloudFront); email: SMTP, POP3, IMAP
+
+Unit 3. Transport Layer (Weeks 5–6)
+- Ports, multiplexing, UDP vs. TCP, 3-way handshake
+- Reliable data transfer: Go-Back-N, Selective Repeat; TCP flow control
+- TCP congestion control: slow start, AIMD
+- Load balancing: ALB vs. NLB, health checks, Auto Scaling, high availability
+
+Unit 4. Network Layer: Addressing (Weeks 7–8)
+- IPv4 addressing, classful vs. CIDR, private ranges
+- Subnetting and AWS VPC subnet design
+- NAT, PAT, DHCP; VPC route tables, IGW, NAT Gateway
+- ICMP (ping, traceroute) and IPv6
+
+Unit 5. Routing and Network Security (Weeks 9–10)
+- Routing algorithms: link-state (Dijkstra), distance-vector (Bellman-Ford)
+- Routing protocols: RIP, OSPF, BGP; AWS route tables
+- Firewalls: stateful vs. stateless; Security Groups vs. NACLs
+- Network attacks (MITM, DNS spoofing, DDoS), VPNs; AWS WAF, Shield, ACM, Flow Logs
+
+Unit 6. Link Layer, Physical Layer, Cloud at Scale (Weeks 11–12)
+- MAC addresses, ARP, Ethernet, CSMA/CD
+- WiFi (802.11), CSMA/CA, WPA2/WPA3; error detection: checksum, CRC
+- Transmission media, encoding, Shannon capacity
+- VPC Peering, Transit Gateway, VPC Endpoints, VPN / Direct Connect, CloudFront
+
+====================================================================
+NUMERICALS TO PRACTISE
+====================================================================
+- Transmission and propagation delay; bottleneck throughput
+- CIDR host counts and subnetting (including AWS 5-reserved-IPs rule)
+- Dijkstra and distance-vector tables
+- Go-Back-N / Selective Repeat traces; TCP cwnd evolution
+- CRC remainder; Shannon capacity
