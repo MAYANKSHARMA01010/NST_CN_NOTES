@@ -1,0 +1,288 @@
+{
+  "checked_on": "2026-12-10",
+  "lectures": [
+    {
+      "lecture": 1,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/jc08yeatrnqt?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/d261268d856d4cc5898c6a9d0ace0ec4.pdf",
+      "sha256": "8c188c0d3da369103e3e75ed3415ee8781ac1b8e1b2d24df4fd359066da264fa",
+      "bytes": 18396665,
+      "pages": 27,
+      "status": "present",
+      "local_file": "01_Notes/001. Computer Networks - Introduction.pdf"
+    },
+    {
+      "lecture": 2,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/m0wbz5m1smqk?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/e52129c0188442c7a28ac140d15eba46.pdf",
+      "sha256": "913d2bb14ca7586a38b1525b47db3a9c5c70122bbbfa7c42019c5d13d9e4a10e",
+      "bytes": 10298303,
+      "pages": 24,
+      "status": "present",
+      "local_file": "01_Notes/002. Moving Data Through the Core.pdf"
+    },
+    {
+      "lecture": 3,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/zfai1upevrkf?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/caaace351c58432099533b9e0a07b377.pdf",
+      "sha256": "029e073a5249975e4f2e08757d927dc93889da72708369039b7d500ab6e7ee73",
+      "bytes": 161948,
+      "pages": 6,
+      "status": "present",
+      "local_file": "01_Notes/003. OSI and TCP-IP Models.pdf"
+    },
+    {
+      "lecture": 4,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/pr9j92oj8t4w?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/518506d976ec4abe985b4d8780b64a88.pdf",
+      "sha256": "c9a41c764e73e2e276e2b4048ddddf6422346c5667ed0a619f9c1c9a4388e028",
+      "bytes": 166413,
+      "pages": 6,
+      "status": "present",
+      "local_file": "01_Notes/004. Networking Devices, Topologies and the Cloud Network.pdf"
+    },
+    {
+      "lecture": 5,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/hedyj5ukhdhf?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/7cc1e330819f4b57a6ea4bc5f49eca32.pdf",
+      "sha256": "7cc87efd2fac142dc44b3102ed4a3c8e39534fd51ef31608857a70fe2c3c9c12",
+      "bytes": 8806960,
+      "pages": 44,
+      "status": "present",
+      "local_file": "01_Notes/005. Application Layer - Architecture, Protocols and APIs.pdf"
+    },
+    {
+      "lecture": 6,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/6i11h71rhf7h?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/6d566678ea1c48d3b09a91380e0b759e.pdf",
+      "sha256": "25073096b2ea1432672ad48edf9305051a6b00812d7d8601609a3a4c962103dc",
+      "bytes": 5470357,
+      "pages": 29,
+      "status": "present",
+      "local_file": "01_Notes/006. HTTPS and the TLS Handshake - Securing the Web.pdf"
+    },
+    {
+      "lecture": 7,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/0dlhdqqbc9rl?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/f2d39885d4f24272afdb76a53b5c1c63.pdf",
+      "sha256": "f40980e7ca419e41c802db82b0ca5d5ef6a2a40a405b0c8ec7cb499e2e774cb1",
+      "bytes": 5814142,
+      "pages": 31,
+      "status": "present",
+      "local_file": "01_Notes/007. Email Protocols, CDNs and Caching.pdf"
+    },
+    {
+      "lecture": 8,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/tvfx69tpm4mm?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/file/course/video_session/whiteboard/60647ff722414476bf713c888aa73937.pdf",
+      "sha256": "0c047b71f377898d02822f728eb51e0b9b39efd6e1f9549750dad983776bafc9",
+      "bytes": 27455562,
+      "pages": 135,
+      "status": "present",
+      "local_file": "01_Notes/008. DNS - The Internet Phone Book and AWS Route 53.pdf"
+    },
+    {
+      "lecture": 9,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/ddaqpt8t9zr8?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/60a7b10c3b4a4db3b25cf859fb8c253b.pdf",
+      "sha256": "2d25fd25df36717768c194925f4cfb7c6dcd7fa858aa5080c65c6bb44fdf0456",
+      "bytes": 4176745,
+      "pages": 28,
+      "status": "present",
+      "local_file": "01_Notes/009. The Transport Layer - Multiplexing, Ports, UDP and the TCP Connection.pdf"
+    },
+    {
+      "lecture": 10,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/zsiy45rl4vtr?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/d7b448ddc93347f29a76cdafb08a5e15.pdf",
+      "sha256": "c101372a0a621c950ed86348f996f970362f54fb0ab1801a0ce4add1b177146d",
+      "bytes": 4923586,
+      "pages": 27,
+      "status": "present",
+      "local_file": "01_Notes/010. Reliable Data Transfer and TCP Flow Control.pdf"
+    },
+    {
+      "lecture": 11,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/zu3cuuiwv27n?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/41e23d42d926462c9759d37822036dba.pdf",
+      "sha256": "ecf91199196be825a56855cbe383754e94eda6088dcf915ed1d440ce409f1308",
+      "bytes": 3829338,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/011-012. TCP Congestion Control Algorithms.pdf"
+    },
+    {
+      "lecture": 12,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/kcjbpr5nooo1?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/42546f4603944fe98838e8696bbc12ef.pdf",
+      "sha256": "ecf91199196be825a56855cbe383754e94eda6088dcf915ed1d440ce409f1308",
+      "bytes": 3829338,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/011-012. TCP Congestion Control Algorithms.pdf"
+    },
+    {
+      "lecture": 13,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/evuwd6vyf8f7?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/32cddaf970dd41d8a386f99db9402199.pdf",
+      "sha256": "0883ce8aed4fd3a9963e5736eb0d424ca82f374f6df30dfe6017da5871c056a0",
+      "bytes": 7265366,
+      "pages": 26,
+      "status": "present",
+      "local_file": "01_Notes/013. Addressing the World - IPv4, Classful History and CIDR.pdf"
+    },
+    {
+      "lecture": 14,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/0vuouyfnnivc?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/07285f27f53846289ce870595e9acf18.pdf",
+      "sha256": "0b22459dcb9a807715572975499ce6536cd55d179caf7530cf9c57bb67053dd6",
+      "bytes": 5064724,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/014. Subnetting in Practice and Designing an AWS VPC.pdf"
+    },
+    {
+      "lecture": 15,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/gyygqut4uk5o?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/c07f36a81fe84dd58794b51483437245.pdf",
+      "sha256": "d6c29ab68fd6c58441d3033fbf322bbadbc15dbb493ad4ba1bf732d11cb136d4",
+      "bytes": 5019247,
+      "pages": 33,
+      "status": "present",
+      "local_file": "01_Notes/015. NAT, PAT, DHCP and VPC Routing.pdf"
+    },
+    {
+      "lecture": 16,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/zxuyiyqs1kf2?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/960cb29552e14977bcbb5fac7b94b88e.pdf",
+      "sha256": "f7986d8bae457fc37ed7db4a5df948c0d2bef98a934b25060b83171fa1edacda",
+      "bytes": 4887832,
+      "pages": 21,
+      "status": "present",
+      "local_file": "01_Notes/016. Diagnostics with ICMP and the Move to IPv6.pdf"
+    },
+    {
+      "lecture": 17,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/rm8aciir6dg7?lectureTab=lecture_notes",
+      "status": "not_posted",
+      "note": "Instructor notes not available on course portal"
+    },
+    {
+      "lecture": 18,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/2bbc4cc89wvu?lectureTab=lecture_notes",
+      "status": "not_posted",
+      "note": "Instructor notes not available on course portal"
+    },
+    {
+      "lecture": 19,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/1nc7skegge3k?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/8642505d76b949ca93677371c53098eb.pdf",
+      "sha256": "b2402f05c13c8bd7a69276ae6f279d32905e65ac4cf64e265776faa9809e11dc",
+      "bytes": 6643726,
+      "pages": 17,
+      "status": "present",
+      "local_file": "01_Notes/019. Link-State and Distance-Vector Routing - Dijkstra and Bellman-Ford.pdf"
+    },
+    {
+      "lecture": 20,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/mw62kyzfb0ce?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/7aff6d8650d84d139b0c8e065fc4154a.pdf",
+      "sha256": "4029300d1f31ea23be6fa47c28a9f24594b0ebe90bd4a7c2486216bcecae5abf",
+      "bytes": 8907365,
+      "pages": 21,
+      "status": "present",
+      "local_file": "01_Notes/020. Routing Protocols in the Wild - RIP, OSPF, BGP and AWS Route Tables.pdf"
+    },
+    {
+      "lecture": 21,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/4rcc1czquufk?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/afd2cab8783e4a49bd83e8429b6ba1f4.pdf",
+      "sha256": "a0ffea5cde3240ec4380ba7dcf245b0b1b95646c14979db755814e85fccf6cc9",
+      "bytes": 3029758,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/021. Network Security I - Firewalls, Security Groups and NACLs.pdf"
+    },
+    {
+      "lecture": 22,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/k41bkt0kih1n?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/c5ca227fc1cf46dabef2238f57d68d70.pdf",
+      "sha256": "1be16670f6e2c9d7e61fcc11153a28a59655ebddd8091a5df71f42c4886fcda3",
+      "bytes": 3078863,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/022. Network Security II - Attacks, VPNs and Cloud Defences.pdf"
+    },
+    {
+      "lecture": 23,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/ojhllmmplami?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/2290dc2875b041d1970408d218d2cad0.pdf",
+      "sha256": "36beb5ea206d00c90d64c1107f5e33117c3e7e1e52a906872da1de13e3afea09",
+      "bytes": 6148270,
+      "pages": 29,
+      "status": "present",
+      "local_file": "01_Notes/023-024. The Data Link Layer - MAC Addresses, ARP and Ethernet.pdf"
+    },
+    {
+      "lecture": 24,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/wime4xzxt6z6?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/323d94c94fbb4774a1fc610c350639da.pdf",
+      "sha256": "36beb5ea206d00c90d64c1107f5e33117c3e7e1e52a906872da1de13e3afea09",
+      "bytes": 6148270,
+      "pages": 29,
+      "status": "present",
+      "local_file": "01_Notes/023-024. The Data Link Layer - MAC Addresses, ARP and Ethernet.pdf"
+    },
+    {
+      "lecture": 25,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/iqa5wct7l77v?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/f8f53d0db5674b7aab990b07447415c3.pdf",
+      "sha256": "6780af96f83bbb48564855e480e16695ae4172d3d2a81901b3644d0412080fa3",
+      "bytes": 5683079,
+      "pages": 21,
+      "status": "present",
+      "local_file": "01_Notes/025. WiFi, CSMA-CA and Detecting Bit Errors.pdf"
+    },
+    {
+      "lecture": 26,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/qvjuazn2jwvk?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/86daed51206b4006810690c89d8a2137.pdf",
+      "sha256": "ccf9a63273e1e547016b4ab68b7157b6b46cfe1ea7b094a8262fb7da3dd346b1",
+      "bytes": 4777108,
+      "pages": 20,
+      "status": "present",
+      "local_file": "01_Notes/026. The Physical Layer - Transmission Media, Encoding and the Shannon Limit.pdf"
+    },
+    {
+      "lecture": 27,
+      "course_url": "https://my.newtonschool.co/course/jg5f7pbsvhhs/lecture/6vfmxk6nxp8y?lectureTab=lecture_notes",
+      "source_url": "https://d3dyfaf3iutrxo.cloudfront.net/general/upload/85321520cc32449fbed4252924fae9d1.pdf",
+      "sha256": "d3fa3fc1a748809a4f01aff0cb269339acc283af192a64645c4daf92f3a05c6e",
+      "bytes": 6097208,
+      "pages": 23,
+      "status": "present",
+      "local_file": "01_Notes/027. Cloud at Scale - Peering, Transit Gateway, Endpoints, Direct Connect and CloudFront.pdf"
+    }
+  ],
+  "summary": {
+    "portal_lectures": 27,
+    "posted_attachments": 25,
+    "unique_pdfs": 23,
+    "missing_downloadable_pdfs": 0,
+    "lectures_without_posted_notes": [
+      17,
+      18
+    ],
+    "shared_pdf_lectures": [
+      [
+        11,
+        12
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "verification": "Downloaded each posted attachment and compared SHA-256 with local files; parsed every PDF to verify page counts."
+  }
+}

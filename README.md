@@ -2,7 +2,7 @@
 
 This repository contains all organized lecture notes, end-semester syllabus and study guides, past contest/mid-semester archives, and practice question banks for the **Computer Networks Course (`CSAI321` / `CSA01C3203`, Semester 5)**.
 
-All materials are categorized into dedicated folders and cross-referenced unit-by-unit (`Units 1–6`, covering all 24 lectures across `Weeks 1–12`), aligned with the structure of the companion **AML** (`NST_AML_Notes`) and **DL** (`NST_DL_Notes`) course repositories.
+All materials are categorized into dedicated folders and cross-referenced unit-by-unit (`Units 1–6`, covering the 24-lecture syllabus across `Weeks 1–12`), aligned with the structure of the companion **AML** (`NST_AML_Notes`) and **DL** (`NST_DL_Notes`) course repositories. The course portal has **27 recorded lecture entries**; their numbering differs from the lecture numbers printed inside some PDFs.
 
 ---
 
@@ -12,7 +12,7 @@ All materials are categorized into dedicated folders and cross-referenced unit-b
 CN/
 ├── .gitignore                                         # Git exclusion rules (.DS_Store, venv, lock files, tmp)
 ├── README.md                                          # Master course documentation & unit-by-unit guide
-├── 01_Notes/                                          # All 23 lecture PDFs (Lectures 1–24, Weeks 1–12)
+├── 01_Notes/                                          # All 23 unique posted PDFs (portal entries 1–27)
 │   ├── 001. Computer Networks - Introduction.pdf
 │   ├── 002. Moving Data Through the Core.pdf
 │   ├── 003. OSI and TCP-IP Models.pdf
@@ -54,6 +54,23 @@ CN/
 └── docs/                                              # Master End-Semester study guide & formula sheets
     └── 00_CN_EndSem_Master_Study_Guide.md             # Complete Units 1–6 study guide, formulas & port/AWS tables
 ```
+
+---
+
+## Lecture PDF Coverage
+
+Verified against all **27 CN course portal lecture pages on 10 December 2026**. All **25 posted PDF attachments** are already saved in `01_Notes/` and match the downloaded originals byte-for-byte (SHA-256). These attachments contain **23 unique PDFs**; no downloadable lecture PDF is missing.
+
+| Portal lecture entries | PDF availability / storage |
+| :--- | :--- |
+| 1–10, 13–16, 19–22, 25–27 | Each posted PDF is saved under its corresponding numbered filename in `01_Notes/`. |
+| 11 and 12 | Identical attachments, saved once as `011-012. TCP Congestion Control Algorithms.pdf`. |
+| 17 and 18 | Portal explicitly shows **“Instructor notes not available”** for both entries. No PDF is posted to download. |
+| 23 and 24 | Identical attachments, saved once as `023-024. The Data Link Layer - MAC Addresses, ARP and Ethernet.pdf`. |
+
+The filename prefixes follow **portal entry numbers**, while the unit tables below follow the syllabus and PDF content. Some portal recording titles also differ from their attached PDF topics. The gaps at `017` and `018` therefore do not indicate missing downloads.
+
+See the [lecture PDF manifest](docs/CN_Lecture_PDF_Manifest.json) for every lecture page, source PDF URL, local filename, page count, size and SHA-256 checksum. Availability is a snapshot of the verification date; future portal uploads require another check.
 
 ---
 
